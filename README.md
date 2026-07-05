@@ -2,7 +2,6 @@
 
 An interactive marionette puppet experience built with vanilla HTML, CSS, and JavaScript. Control a skeletal figure on a theatrical stage — pull the strings, switch moods, and watch the puppet respond with fluid motion, particle effects, and atmospheric lighting.
 
-**[Live Demo](https://hamse122.github.io/The-Living-Mannequin/)** *(if deployed)* · **[Report an Issue](https://github.com/hamse122/The-Living-Mannequin/issues)**
 
 ---
 
@@ -57,43 +56,6 @@ npx serve .
 
 Then visit `http://localhost:8080` in your browser.
 
----
-
-## Controls
-
-| Input | Action |
-|-------|--------|
-| **Click a mood button** | Switch the puppet to that animation |
-| **Keyboard shortcuts** | Press the letter shown on each button (see table below) |
-| **Mouse movement** | Subtle stage fog parallax and puppet sway |
-| **Mouse click** | Particle burst at cursor position |
-
-### Keyboard Shortcuts
-
-| Key | Mood | Key | Mood |
-|-----|------|-----|------|
-| `Q` | idle | `I` | jump |
-| `W` | dance | `A` | pray |
-| `E` | walk | `S` | glitch |
-| `R` | wave | `D` | drunk |
-| `T` | zombie | `F` | bow |
-| `Y` | sit | `G` | scare |
-| `U` | — | `H` | float |
-| | | `J` | spin |
-| | | `K` | collapse |
-
----
-
-## Project Structure
-
-```
-The-Living-Mannequin/
-├── index.html      # Stage markup — puppet skeleton, SVG strings, UI shell
-├── style.css       # Theatre aesthetic, puppet parts, mood effects, UI
-├── script.js       # Mood engine, animation loop, particles, input handling
-├── LICENSE         # MIT License
-└── README.md       # Project documentation
-```
 
 ---
 
